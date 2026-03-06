@@ -1,0 +1,1512 @@
+Starting
+
+Reading distances (ivic)
+
+All input read!!!
+
+Optimizing the wave function
+
+1 / 500
+Acceptance spin-flip : 0.484675
+
+2 / 500
+Acceptance spin-flip : 0.475537
+
+3 / 500
+Acceptance spin-flip : 0.467443
+
+4 / 500
+Acceptance spin-flip : 0.459529
+
+5 / 500
+Acceptance spin-flip : 0.453514
+
+6 / 500
+Acceptance spin-flip : 0.446843
+
+7 / 500
+Acceptance spin-flip : 0.443251
+
+8 / 500
+Acceptance spin-flip : 0.436737
+
+9 / 500
+Acceptance spin-flip : 0.432459
+
+10 / 500
+Acceptance spin-flip : 0.428702
+
+11 / 500
+Acceptance spin-flip : 0.424192
+
+12 / 500
+Acceptance spin-flip : 0.421518
+
+13 / 500
+Acceptance spin-flip : 0.417478
+
+14 / 500
+Acceptance spin-flip : 0.413898
+
+15 / 500
+Acceptance spin-flip : 0.412675
+
+16 / 500
+Acceptance spin-flip : 0.409573
+
+17 / 500
+Acceptance spin-flip : 0.406525
+
+18 / 500
+Acceptance spin-flip : 0.404537
+
+19 / 500
+Acceptance spin-flip : 0.403639
+
+20 / 500
+Acceptance spin-flip : 0.401745
+
+21 / 500
+Acceptance spin-flip : 0.40122
+
+22 / 500
+Acceptance spin-flip : 0.398133
+
+23 / 500
+Acceptance spin-flip : 0.398012
+
+24 / 500
+Acceptance spin-flip : 0.396671
+
+25 / 500
+Acceptance spin-flip : 0.397588
+
+26 / 500
+Acceptance spin-flip : 0.394643
+
+27 / 500
+Acceptance spin-flip : 0.395714
+
+28 / 500
+Acceptance spin-flip : 0.392655
+
+29 / 500
+Acceptance spin-flip : 0.395365
+
+30 / 500
+Acceptance spin-flip : 0.391043
+
+31 / 500
+Acceptance spin-flip : 0.391467
+
+32 / 500
+Acceptance spin-flip : 0.392373
+
+33 / 500
+Acceptance spin-flip : 0.390604
+
+34 / 500
+Acceptance spin-flip : 0.391035
+
+35 / 500
+Acceptance spin-flip : 0.390867
+
+36 / 500
+Acceptance spin-flip : 0.392663
+
+37 / 500
+Acceptance spin-flip : 0.389992
+
+38 / 500
+Acceptance spin-flip : 0.390843
+
+39 / 500
+Acceptance spin-flip : 0.387639
+
+40 / 500
+Acceptance spin-flip : 0.389573
+
+41 / 500
+Acceptance spin-flip : 0.390725
+
+42 / 500
+Acceptance spin-flip : 0.389094
+
+43 / 500
+Acceptance spin-flip : 0.388157
+
+44 / 500
+Acceptance spin-flip : 0.389784
+
+45 / 500
+Acceptance spin-flip : 0.38858
+
+46 / 500
+Acceptance spin-flip : 0.389365
+
+47 / 500
+Acceptance spin-flip : 0.389424
+
+48 / 500
+Acceptance spin-flip : 0.387686
+
+49 / 500
+Acceptance spin-flip : 0.387294
+
+50 / 500
+Acceptance spin-flip : 0.387761
+
+51 / 500
+Acceptance spin-flip : 0.386761
+
+52 / 500
+Acceptance spin-flip : 0.386773
+
+53 / 500
+Acceptance spin-flip : 0.388416
+
+54 / 500
+Acceptance spin-flip : 0.387722
+
+55 / 500
+Acceptance spin-flip : 0.385149
+
+56 / 500
+Acceptance spin-flip : 0.389765
+
+57 / 500
+Acceptance spin-flip : 0.385463
+
+58 / 500
+Acceptance spin-flip : 0.38751
+
+59 / 500
+Acceptance spin-flip : 0.38638
+
+60 / 500
+Acceptance spin-flip : 0.387616
+
+61 / 500
+Acceptance spin-flip : 0.386659
+
+62 / 500
+Acceptance spin-flip : 0.38758
+
+63 / 500
+Acceptance spin-flip : 0.387322
+
+64 / 500
+Acceptance spin-flip : 0.387639
+
+65 / 500
+Acceptance spin-flip : 0.387561
+
+66 / 500
+Acceptance spin-flip : 0.384643
+
+67 / 500
+Acceptance spin-flip : 0.388733
+
+68 / 500
+Acceptance spin-flip : 0.386761
+
+69 / 500
+Acceptance spin-flip : 0.387408
+
+70 / 500
+Acceptance spin-flip : 0.385906
+
+71 / 500
+Acceptance spin-flip : 0.386639
+
+72 / 500
+Acceptance spin-flip : 0.386067
+
+73 / 500
+Acceptance spin-flip : 0.387733
+
+74 / 500
+Acceptance spin-flip : 0.387322
+
+75 / 500
+Acceptance spin-flip : 0.386239
+
+76 / 500
+Acceptance spin-flip : 0.387576
+
+77 / 500
+Acceptance spin-flip : 0.386467
+
+78 / 500
+Acceptance spin-flip : 0.385608
+
+79 / 500
+Acceptance spin-flip : 0.386812
+
+80 / 500
+Acceptance spin-flip : 0.384039
+
+81 / 500
+Acceptance spin-flip : 0.388184
+
+82 / 500
+Acceptance spin-flip : 0.387114
+
+83 / 500
+Acceptance spin-flip : 0.386784
+
+84 / 500
+Acceptance spin-flip : 0.387208
+
+85 / 500
+Acceptance spin-flip : 0.385922
+
+86 / 500
+Acceptance spin-flip : 0.386043
+
+87 / 500
+Acceptance spin-flip : 0.385663
+
+88 / 500
+Acceptance spin-flip : 0.385694
+
+89 / 500
+Acceptance spin-flip : 0.386796
+
+90 / 500
+Acceptance spin-flip : 0.389149
+
+91 / 500
+Acceptance spin-flip : 0.386184
+
+92 / 500
+Acceptance spin-flip : 0.385475
+
+93 / 500
+Acceptance spin-flip : 0.3876
+
+94 / 500
+Acceptance spin-flip : 0.388239
+
+95 / 500
+Acceptance spin-flip : 0.386796
+
+96 / 500
+Acceptance spin-flip : 0.385922
+
+97 / 500
+Acceptance spin-flip : 0.385192
+
+98 / 500
+Acceptance spin-flip : 0.386996
+
+99 / 500
+Acceptance spin-flip : 0.387024
+
+100 / 500
+Acceptance spin-flip : 0.38489
+
+101 / 500
+Acceptance spin-flip : 0.38722
+
+102 / 500
+Acceptance spin-flip : 0.387325
+
+103 / 500
+Acceptance spin-flip : 0.385514
+
+104 / 500
+Acceptance spin-flip : 0.385984
+
+105 / 500
+Acceptance spin-flip : 0.385753
+
+106 / 500
+Acceptance spin-flip : 0.388235
+
+107 / 500
+Acceptance spin-flip : 0.386227
+
+108 / 500
+Acceptance spin-flip : 0.386275
+
+109 / 500
+Acceptance spin-flip : 0.383545
+
+110 / 500
+Acceptance spin-flip : 0.387263
+
+111 / 500
+Acceptance spin-flip : 0.385569
+
+112 / 500
+Acceptance spin-flip : 0.38651
+
+113 / 500
+Acceptance spin-flip : 0.386502
+
+114 / 500
+Acceptance spin-flip : 0.387553
+
+115 / 500
+Acceptance spin-flip : 0.385278
+
+116 / 500
+Acceptance spin-flip : 0.387008
+
+117 / 500
+Acceptance spin-flip : 0.385208
+
+118 / 500
+Acceptance spin-flip : 0.386141
+
+119 / 500
+Acceptance spin-flip : 0.387263
+
+120 / 500
+Acceptance spin-flip : 0.386624
+
+121 / 500
+Acceptance spin-flip : 0.386788
+
+122 / 500
+Acceptance spin-flip : 0.38611
+
+123 / 500
+Acceptance spin-flip : 0.385808
+
+124 / 500
+Acceptance spin-flip : 0.385769
+
+125 / 500
+Acceptance spin-flip : 0.386596
+
+126 / 500
+Acceptance spin-flip : 0.387157
+
+127 / 500
+Acceptance spin-flip : 0.387063
+
+128 / 500
+Acceptance spin-flip : 0.385086
+
+129 / 500
+Acceptance spin-flip : 0.387141
+
+130 / 500
+Acceptance spin-flip : 0.386871
+
+131 / 500
+Acceptance spin-flip : 0.385471
+
+132 / 500
+Acceptance spin-flip : 0.386118
+
+133 / 500
+Acceptance spin-flip : 0.385969
+
+134 / 500
+Acceptance spin-flip : 0.3856
+
+135 / 500
+Acceptance spin-flip : 0.385455
+
+136 / 500
+Acceptance spin-flip : 0.385224
+
+137 / 500
+Acceptance spin-flip : 0.387651
+
+138 / 500
+Acceptance spin-flip : 0.386439
+
+139 / 500
+Acceptance spin-flip : 0.384737
+
+140 / 500
+Acceptance spin-flip : 0.386969
+
+141 / 500
+Acceptance spin-flip : 0.386455
+
+142 / 500
+Acceptance spin-flip : 0.386365
+
+143 / 500
+Acceptance spin-flip : 0.386588
+
+144 / 500
+Acceptance spin-flip : 0.38791
+
+145 / 500
+Acceptance spin-flip : 0.386561
+
+146 / 500
+Acceptance spin-flip : 0.38562
+
+147 / 500
+Acceptance spin-flip : 0.386192
+
+148 / 500
+Acceptance spin-flip : 0.387643
+
+149 / 500
+Acceptance spin-flip : 0.387871
+
+150 / 500
+Acceptance spin-flip : 0.387616
+
+151 / 500
+Acceptance spin-flip : 0.386361
+
+152 / 500
+Acceptance spin-flip : 0.386855
+
+153 / 500
+Acceptance spin-flip : 0.387902
+
+154 / 500
+Acceptance spin-flip : 0.387718
+
+155 / 500
+Acceptance spin-flip : 0.384235
+
+156 / 500
+Acceptance spin-flip : 0.386149
+
+157 / 500
+Acceptance spin-flip : 0.387082
+
+158 / 500
+Acceptance spin-flip : 0.387345
+
+159 / 500
+Acceptance spin-flip : 0.387529
+
+160 / 500
+Acceptance spin-flip : 0.383604
+
+161 / 500
+Acceptance spin-flip : 0.388416
+
+162 / 500
+Acceptance spin-flip : 0.386804
+
+163 / 500
+Acceptance spin-flip : 0.38689
+
+164 / 500
+Acceptance spin-flip : 0.385306
+
+165 / 500
+Acceptance spin-flip : 0.385294
+
+166 / 500
+Acceptance spin-flip : 0.388957
+
+167 / 500
+Acceptance spin-flip : 0.385843
+
+168 / 500
+Acceptance spin-flip : 0.387031
+
+169 / 500
+Acceptance spin-flip : 0.386976
+
+170 / 500
+Acceptance spin-flip : 0.386761
+
+171 / 500
+Acceptance spin-flip : 0.385494
+
+172 / 500
+Acceptance spin-flip : 0.386412
+
+173 / 500
+Acceptance spin-flip : 0.386451
+
+174 / 500
+Acceptance spin-flip : 0.38551
+
+175 / 500
+Acceptance spin-flip : 0.387294
+
+176 / 500
+Acceptance spin-flip : 0.386573
+
+177 / 500
+Acceptance spin-flip : 0.384702
+
+178 / 500
+Acceptance spin-flip : 0.387059
+
+179 / 500
+Acceptance spin-flip : 0.387663
+
+180 / 500
+Acceptance spin-flip : 0.387416
+
+181 / 500
+Acceptance spin-flip : 0.385894
+
+182 / 500
+Acceptance spin-flip : 0.387082
+
+183 / 500
+Acceptance spin-flip : 0.385224
+
+184 / 500
+Acceptance spin-flip : 0.38711
+
+185 / 500
+Acceptance spin-flip : 0.385945
+
+186 / 500
+Acceptance spin-flip : 0.386384
+
+187 / 500
+Acceptance spin-flip : 0.386255
+
+188 / 500
+Acceptance spin-flip : 0.38762
+
+189 / 500
+Acceptance spin-flip : 0.388741
+
+190 / 500
+Acceptance spin-flip : 0.385682
+
+191 / 500
+Acceptance spin-flip : 0.3856
+
+192 / 500
+Acceptance spin-flip : 0.386255
+
+193 / 500
+Acceptance spin-flip : 0.386106
+
+194 / 500
+Acceptance spin-flip : 0.386863
+
+195 / 500
+Acceptance spin-flip : 0.386118
+
+196 / 500
+Acceptance spin-flip : 0.386914
+
+197 / 500
+Acceptance spin-flip : 0.38729
+
+198 / 500
+Acceptance spin-flip : 0.386647
+
+199 / 500
+Acceptance spin-flip : 0.387973
+
+200 / 500
+Acceptance spin-flip : 0.384941
+
+201 / 500
+Acceptance spin-flip : 0.388533
+
+202 / 500
+Acceptance spin-flip : 0.386561
+
+203 / 500
+Acceptance spin-flip : 0.38682
+
+204 / 500
+Acceptance spin-flip : 0.38598
+
+205 / 500
+Acceptance spin-flip : 0.385467
+
+206 / 500
+Acceptance spin-flip : 0.386945
+
+207 / 500
+Acceptance spin-flip : 0.388055
+
+208 / 500
+Acceptance spin-flip : 0.38529
+
+209 / 500
+Acceptance spin-flip : 0.385235
+
+210 / 500
+Acceptance spin-flip : 0.387541
+
+211 / 500
+Acceptance spin-flip : 0.386584
+
+212 / 500
+Acceptance spin-flip : 0.387059
+
+213 / 500
+Acceptance spin-flip : 0.386851
+
+214 / 500
+Acceptance spin-flip : 0.386525
+
+215 / 500
+Acceptance spin-flip : 0.386141
+
+216 / 500
+Acceptance spin-flip : 0.387004
+
+217 / 500
+Acceptance spin-flip : 0.383816
+
+218 / 500
+Acceptance spin-flip : 0.387067
+
+219 / 500
+Acceptance spin-flip : 0.385459
+
+220 / 500
+Acceptance spin-flip : 0.386455
+
+221 / 500
+Acceptance spin-flip : 0.38511
+
+222 / 500
+Acceptance spin-flip : 0.386016
+
+223 / 500
+Acceptance spin-flip : 0.386204
+
+224 / 500
+Acceptance spin-flip : 0.386792
+
+225 / 500
+Acceptance spin-flip : 0.38778
+
+226 / 500
+Acceptance spin-flip : 0.385012
+
+227 / 500
+Acceptance spin-flip : 0.387604
+
+228 / 500
+Acceptance spin-flip : 0.385867
+
+229 / 500
+Acceptance spin-flip : 0.386765
+
+230 / 500
+Acceptance spin-flip : 0.386082
+
+231 / 500
+Acceptance spin-flip : 0.387145
+
+232 / 500
+Acceptance spin-flip : 0.386698
+
+233 / 500
+Acceptance spin-flip : 0.385855
+
+234 / 500
+Acceptance spin-flip : 0.386992
+
+235 / 500
+Acceptance spin-flip : 0.385027
+
+236 / 500
+Acceptance spin-flip : 0.387024
+
+237 / 500
+Acceptance spin-flip : 0.387322
+
+238 / 500
+Acceptance spin-flip : 0.386973
+
+239 / 500
+Acceptance spin-flip : 0.386067
+
+240 / 500
+Acceptance spin-flip : 0.386439
+
+241 / 500
+Acceptance spin-flip : 0.387871
+
+242 / 500
+Acceptance spin-flip : 0.385765
+
+243 / 500
+Acceptance spin-flip : 0.386608
+
+244 / 500
+Acceptance spin-flip : 0.386847
+
+245 / 500
+Acceptance spin-flip : 0.385051
+
+246 / 500
+Acceptance spin-flip : 0.384608
+
+247 / 500
+Acceptance spin-flip : 0.386031
+
+248 / 500
+Acceptance spin-flip : 0.386741
+
+249 / 500
+Acceptance spin-flip : 0.387812
+
+250 / 500
+Acceptance spin-flip : 0.385769
+
+251 / 500
+Acceptance spin-flip : 0.389176
+
+252 / 500
+Acceptance spin-flip : 0.386173
+
+253 / 500
+Acceptance spin-flip : 0.388169
+
+254 / 500
+Acceptance spin-flip : 0.385455
+
+255 / 500
+Acceptance spin-flip : 0.385659
+
+256 / 500
+Acceptance spin-flip : 0.385871
+
+257 / 500
+Acceptance spin-flip : 0.388757
+
+258 / 500
+Acceptance spin-flip : 0.386576
+
+259 / 500
+Acceptance spin-flip : 0.385314
+
+260 / 500
+Acceptance spin-flip : 0.387255
+
+261 / 500
+Acceptance spin-flip : 0.38522
+
+262 / 500
+Acceptance spin-flip : 0.386992
+
+263 / 500
+Acceptance spin-flip : 0.387047
+
+264 / 500
+Acceptance spin-flip : 0.388906
+
+265 / 500
+Acceptance spin-flip : 0.38482
+
+266 / 500
+Acceptance spin-flip : 0.386631
+
+267 / 500
+Acceptance spin-flip : 0.38811
+
+268 / 500
+Acceptance spin-flip : 0.385847
+
+269 / 500
+Acceptance spin-flip : 0.386231
+
+270 / 500
+Acceptance spin-flip : 0.385839
+
+271 / 500
+Acceptance spin-flip : 0.385878
+
+272 / 500
+Acceptance spin-flip : 0.387145
+
+273 / 500
+Acceptance spin-flip : 0.385235
+
+274 / 500
+Acceptance spin-flip : 0.386784
+
+275 / 500
+Acceptance spin-flip : 0.387333
+
+276 / 500
+Acceptance spin-flip : 0.387741
+
+277 / 500
+Acceptance spin-flip : 0.384906
+
+278 / 500
+Acceptance spin-flip : 0.387427
+
+279 / 500
+Acceptance spin-flip : 0.385733
+
+280 / 500
+Acceptance spin-flip : 0.385859
+
+281 / 500
+Acceptance spin-flip : 0.385592
+
+282 / 500
+Acceptance spin-flip : 0.385941
+
+283 / 500
+Acceptance spin-flip : 0.387004
+
+284 / 500
+Acceptance spin-flip : 0.386306
+
+285 / 500
+Acceptance spin-flip : 0.386063
+
+286 / 500
+Acceptance spin-flip : 0.386953
+
+287 / 500
+Acceptance spin-flip : 0.385329
+
+288 / 500
+Acceptance spin-flip : 0.387106
+
+289 / 500
+Acceptance spin-flip : 0.387914
+
+290 / 500
+Acceptance spin-flip : 0.387267
+
+291 / 500
+Acceptance spin-flip : 0.386263
+
+292 / 500
+Acceptance spin-flip : 0.385694
+
+293 / 500
+Acceptance spin-flip : 0.38731
+
+294 / 500
+Acceptance spin-flip : 0.387259
+
+295 / 500
+Acceptance spin-flip : 0.3862
+
+296 / 500
+Acceptance spin-flip : 0.387118
+
+297 / 500
+Acceptance spin-flip : 0.385278
+
+298 / 500
+Acceptance spin-flip : 0.384235
+
+299 / 500
+Acceptance spin-flip : 0.388969
+
+300 / 500
+Acceptance spin-flip : 0.384859
+
+301 / 500
+Acceptance spin-flip : 0.387941
+
+302 / 500
+Acceptance spin-flip : 0.386408
+
+303 / 500
+Acceptance spin-flip : 0.386922
+
+304 / 500
+Acceptance spin-flip : 0.387737
+
+305 / 500
+Acceptance spin-flip : 0.386773
+
+306 / 500
+Acceptance spin-flip : 0.386847
+
+307 / 500
+Acceptance spin-flip : 0.387357
+
+308 / 500
+Acceptance spin-flip : 0.386902
+
+309 / 500
+Acceptance spin-flip : 0.386933
+
+310 / 500
+Acceptance spin-flip : 0.384149
+
+311 / 500
+Acceptance spin-flip : 0.387157
+
+312 / 500
+Acceptance spin-flip : 0.387067
+
+313 / 500
+Acceptance spin-flip : 0.38569
+
+314 / 500
+Acceptance spin-flip : 0.386898
+
+315 / 500
+Acceptance spin-flip : 0.387267
+
+316 / 500
+Acceptance spin-flip : 0.386176
+
+317 / 500
+Acceptance spin-flip : 0.386471
+
+318 / 500
+Acceptance spin-flip : 0.38709
+
+319 / 500
+Acceptance spin-flip : 0.387467
+
+320 / 500
+Acceptance spin-flip : 0.384443
+
+321 / 500
+Acceptance spin-flip : 0.385902
+
+322 / 500
+Acceptance spin-flip : 0.385855
+
+323 / 500
+Acceptance spin-flip : 0.386227
+
+324 / 500
+Acceptance spin-flip : 0.385294
+
+325 / 500
+Acceptance spin-flip : 0.386973
+
+326 / 500
+Acceptance spin-flip : 0.386404
+
+327 / 500
+Acceptance spin-flip : 0.385424
+
+328 / 500
+Acceptance spin-flip : 0.386937
+
+329 / 500
+Acceptance spin-flip : 0.384925
+
+330 / 500
+Acceptance spin-flip : 0.385718
+
+331 / 500
+Acceptance spin-flip : 0.386224
+
+332 / 500
+Acceptance spin-flip : 0.386522
+
+333 / 500
+Acceptance spin-flip : 0.386157
+
+334 / 500
+Acceptance spin-flip : 0.38502
+
+335 / 500
+Acceptance spin-flip : 0.38602
+
+336 / 500
+Acceptance spin-flip : 0.3878
+
+337 / 500
+Acceptance spin-flip : 0.386012
+
+338 / 500
+Acceptance spin-flip : 0.387753
+
+339 / 500
+Acceptance spin-flip : 0.387804
+
+340 / 500
+Acceptance spin-flip : 0.38618
+
+341 / 500
+Acceptance spin-flip : 0.387671
+
+342 / 500
+Acceptance spin-flip : 0.386639
+
+343 / 500
+Acceptance spin-flip : 0.387157
+
+344 / 500
+Acceptance spin-flip : 0.386353
+
+345 / 500
+Acceptance spin-flip : 0.385596
+
+346 / 500
+Acceptance spin-flip : 0.386498
+
+347 / 500
+Acceptance spin-flip : 0.386804
+
+348 / 500
+Acceptance spin-flip : 0.385831
+
+349 / 500
+Acceptance spin-flip : 0.384957
+
+350 / 500
+Acceptance spin-flip : 0.385486
+
+351 / 500
+Acceptance spin-flip : 0.385584
+
+352 / 500
+Acceptance spin-flip : 0.386824
+
+353 / 500
+Acceptance spin-flip : 0.386008
+
+354 / 500
+Acceptance spin-flip : 0.386118
+
+355 / 500
+Acceptance spin-flip : 0.386435
+
+356 / 500
+Acceptance spin-flip : 0.387812
+
+357 / 500
+Acceptance spin-flip : 0.384451
+
+358 / 500
+Acceptance spin-flip : 0.386804
+
+359 / 500
+Acceptance spin-flip : 0.38518
+
+360 / 500
+Acceptance spin-flip : 0.384067
+
+361 / 500
+Acceptance spin-flip : 0.387847
+
+362 / 500
+Acceptance spin-flip : 0.387212
+
+363 / 500
+Acceptance spin-flip : 0.386678
+
+364 / 500
+Acceptance spin-flip : 0.386659
+
+365 / 500
+Acceptance spin-flip : 0.38629
+
+366 / 500
+Acceptance spin-flip : 0.387761
+
+367 / 500
+Acceptance spin-flip : 0.387478
+
+368 / 500
+Acceptance spin-flip : 0.384976
+
+369 / 500
+Acceptance spin-flip : 0.386325
+
+370 / 500
+Acceptance spin-flip : 0.385482
+
+371 / 500
+Acceptance spin-flip : 0.385737
+
+372 / 500
+Acceptance spin-flip : 0.386584
+
+373 / 500
+Acceptance spin-flip : 0.385502
+
+374 / 500
+Acceptance spin-flip : 0.385447
+
+375 / 500
+Acceptance spin-flip : 0.3856
+
+376 / 500
+Acceptance spin-flip : 0.38622
+
+377 / 500
+Acceptance spin-flip : 0.387259
+
+378 / 500
+Acceptance spin-flip : 0.387949
+
+379 / 500
+Acceptance spin-flip : 0.387451
+
+380 / 500
+Acceptance spin-flip : 0.387769
+
+381 / 500
+Acceptance spin-flip : 0.386271
+
+382 / 500
+Acceptance spin-flip : 0.385392
+
+383 / 500
+Acceptance spin-flip : 0.387745
+
+384 / 500
+Acceptance spin-flip : 0.385318
+
+385 / 500
+Acceptance spin-flip : 0.38642
+
+386 / 500
+Acceptance spin-flip : 0.386541
+
+387 / 500
+Acceptance spin-flip : 0.386027
+
+388 / 500
+Acceptance spin-flip : 0.386867
+
+389 / 500
+Acceptance spin-flip : 0.385404
+
+390 / 500
+Acceptance spin-flip : 0.38691
+
+391 / 500
+Acceptance spin-flip : 0.385992
+
+392 / 500
+Acceptance spin-flip : 0.387404
+
+393 / 500
+Acceptance spin-flip : 0.386145
+
+394 / 500
+Acceptance spin-flip : 0.385953
+
+395 / 500
+Acceptance spin-flip : 0.385443
+
+396 / 500
+Acceptance spin-flip : 0.384835
+
+397 / 500
+Acceptance spin-flip : 0.386988
+
+398 / 500
+Acceptance spin-flip : 0.386494
+
+399 / 500
+Acceptance spin-flip : 0.386757
+
+400 / 500
+Acceptance spin-flip : 0.385965
+
+401 / 500
+Acceptance spin-flip : 0.387733
+
+402 / 500
+Acceptance spin-flip : 0.385478
+
+403 / 500
+Acceptance spin-flip : 0.385561
+
+404 / 500
+Acceptance spin-flip : 0.384886
+
+405 / 500
+Acceptance spin-flip : 0.385925
+
+406 / 500
+Acceptance spin-flip : 0.387949
+
+407 / 500
+Acceptance spin-flip : 0.3858
+
+408 / 500
+Acceptance spin-flip : 0.385992
+
+409 / 500
+Acceptance spin-flip : 0.387843
+
+410 / 500
+Acceptance spin-flip : 0.38549
+
+411 / 500
+Acceptance spin-flip : 0.385831
+
+412 / 500
+Acceptance spin-flip : 0.387408
+
+413 / 500
+Acceptance spin-flip : 0.386016
+
+414 / 500
+Acceptance spin-flip : 0.386518
+
+415 / 500
+Acceptance spin-flip : 0.387992
+
+416 / 500
+Acceptance spin-flip : 0.385569
+
+417 / 500
+Acceptance spin-flip : 0.386498
+
+418 / 500
+Acceptance spin-flip : 0.384961
+
+419 / 500
+Acceptance spin-flip : 0.385773
+
+420 / 500
+Acceptance spin-flip : 0.386922
+
+421 / 500
+Acceptance spin-flip : 0.385376
+
+422 / 500
+Acceptance spin-flip : 0.385894
+
+423 / 500
+Acceptance spin-flip : 0.386557
+
+424 / 500
+Acceptance spin-flip : 0.387204
+
+425 / 500
+Acceptance spin-flip : 0.385427
+
+426 / 500
+Acceptance spin-flip : 0.387133
+
+427 / 500
+Acceptance spin-flip : 0.387212
+
+428 / 500
+Acceptance spin-flip : 0.385757
+
+429 / 500
+Acceptance spin-flip : 0.385439
+
+430 / 500
+Acceptance spin-flip : 0.385902
+
+431 / 500
+Acceptance spin-flip : 0.386404
+
+432 / 500
+Acceptance spin-flip : 0.386075
+
+433 / 500
+Acceptance spin-flip : 0.384471
+
+434 / 500
+Acceptance spin-flip : 0.386561
+
+435 / 500
+Acceptance spin-flip : 0.388031
+
+436 / 500
+Acceptance spin-flip : 0.386106
+
+437 / 500
+Acceptance spin-flip : 0.387651
+
+438 / 500
+Acceptance spin-flip : 0.385741
+
+439 / 500
+Acceptance spin-flip : 0.386467
+
+440 / 500
+Acceptance spin-flip : 0.385106
+
+441 / 500
+Acceptance spin-flip : 0.385604
+
+442 / 500
+Acceptance spin-flip : 0.385204
+
+443 / 500
+Acceptance spin-flip : 0.386651
+
+444 / 500
+Acceptance spin-flip : 0.385624
+
+445 / 500
+Acceptance spin-flip : 0.386565
+
+446 / 500
+Acceptance spin-flip : 0.3844
+
+447 / 500
+Acceptance spin-flip : 0.385984
+
+448 / 500
+Acceptance spin-flip : 0.384447
+
+449 / 500
+Acceptance spin-flip : 0.385118
+
+450 / 500
+Acceptance spin-flip : 0.38698
+
+451 / 500
+Acceptance spin-flip : 0.385612
+
+452 / 500
+Acceptance spin-flip : 0.386957
+
+453 / 500
+Acceptance spin-flip : 0.386475
+
+454 / 500
+Acceptance spin-flip : 0.386851
+
+455 / 500
+Acceptance spin-flip : 0.384608
+
+456 / 500
+Acceptance spin-flip : 0.386957
+
+457 / 500
+Acceptance spin-flip : 0.385392
+
+458 / 500
+Acceptance spin-flip : 0.388239
+
+459 / 500
+Acceptance spin-flip : 0.386039
+
+460 / 500
+Acceptance spin-flip : 0.386553
+
+461 / 500
+Acceptance spin-flip : 0.385816
+
+462 / 500
+Acceptance spin-flip : 0.3858
+
+463 / 500
+Acceptance spin-flip : 0.387588
+
+464 / 500
+Acceptance spin-flip : 0.38551
+
+465 / 500
+Acceptance spin-flip : 0.386576
+
+466 / 500
+Acceptance spin-flip : 0.386745
+
+467 / 500
+Acceptance spin-flip : 0.386302
+
+468 / 500
+Acceptance spin-flip : 0.386318
+
+469 / 500
+Acceptance spin-flip : 0.38562
+
+470 / 500
+Acceptance spin-flip : 0.386149
+
+471 / 500
+Acceptance spin-flip : 0.38478
+
+472 / 500
+Acceptance spin-flip : 0.386725
+
+473 / 500
+Acceptance spin-flip : 0.38638
+
+474 / 500
+Acceptance spin-flip : 0.386518
+
+475 / 500
+Acceptance spin-flip : 0.384918
+
+476 / 500
+Acceptance spin-flip : 0.38702
+
+477 / 500
+Acceptance spin-flip : 0.38591
+
+478 / 500
+Acceptance spin-flip : 0.384792
+
+479 / 500
+Acceptance spin-flip : 0.387188
+
+480 / 500
+Acceptance spin-flip : 0.385859
+
+481 / 500
+Acceptance spin-flip : 0.384878
+
+482 / 500
+Acceptance spin-flip : 0.386729
+
+483 / 500
+Acceptance spin-flip : 0.385212
+
+484 / 500
+Acceptance spin-flip : 0.385325
+
+485 / 500
+Acceptance spin-flip : 0.388353
+
+486 / 500
+Acceptance spin-flip : 0.386467
+
+487 / 500
+Acceptance spin-flip : 0.385996
+
+488 / 500
+Acceptance spin-flip : 0.385643
+
+489 / 500
+Acceptance spin-flip : 0.386345
+
+490 / 500
+Acceptance spin-flip : 0.386655
+
+491 / 500
+Acceptance spin-flip : 0.385267
+
+492 / 500
+Acceptance spin-flip : 0.387337
+
+493 / 500
+Acceptance spin-flip : 0.387106
+
+494 / 500
+Acceptance spin-flip : 0.385525
+
+495 / 500
+Acceptance spin-flip : 0.387
+
+496 / 500
+Acceptance spin-flip : 0.386431
+
+497 / 500
+Acceptance spin-flip : 0.388231
+
+498 / 500
+Acceptance spin-flip : 0.387635
+
+499 / 500
+Acceptance spin-flip : 0.386686
+
+500 / 500
+Acceptance spin-flip : 0.387047
+
+Finished
+
+14.4984
+
